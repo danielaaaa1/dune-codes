@@ -1,0 +1,172 @@
+@import url('https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+#hand-god {
+  margin-top: 15px;
+  margin-bottom: 15px;
+  --width: 520px;
+  --accent: #59575C;
+  --bg: #090909;
+  --box: #111111;
+  --box2: #0d0d0d;
+  --line: #242424;
+  --text: #b7b4ba;
+  --soft: #88848b;
+}
+
+#hand-god .container {
+  width: var(--width);
+  background: linear-gradient(to bottom, #0c0c0c 0%, #080808 100%);
+  border: 1px solid var(--line);
+  padding: 12px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.02);
+margin: 0 auto;
+}
+
+#hand-god .container::before {
+  content: "";
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 180px;
+  height: 180px;
+  border: 1px solid rgba(89,87,92,.18);
+  border-radius: 100%;
+}
+
+#hand-god .container::after {
+  content: "✢";
+  position: absolute;
+  right: 18px;
+  top: 10px;
+  font: 400 30px/100% 'Literata';
+  color: rgba(89,87,92,.22);
+}
+
+#hand-god .top {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: linear-gradient(to right, rgba(89,87,92,.18), transparent 75%);
+  border: 1px solid var(--line);
+  padding: 14px 18px;
+  position: relative;
+  overflow: hidden;
+}
+
+#hand-god .top::before {
+  content: "";
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  top: 8px;
+  height: 1px;
+  background: linear-gradient(to right, transparent, rgba(255,255,255,.06), transparent);
+}
+
+#hand-god .top::after {
+  content: "";
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 8px;
+  height: 1px;
+  background: linear-gradient(to right, transparent, rgba(255,255,255,.06), transparent);
+}
+
+#hand-god .icon {
+  width: 62px;
+  height: 82px;
+  background: #0b0b0b;
+  border: 1px solid rgba(89,87,92,.45);
+  border-radius: 32px 32px 4px 4px;
+  padding: 5px;
+  position: relative;
+  margin-left: 2px;
+}
+
+#hand-god .icon::before {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  border: 1px solid rgba(255,255,255,.05);
+  border-radius: 28px 28px 2px 2px;
+  pointer-events: none;
+}
+
+#hand-god .icon img {
+  width: 100%;
+  height: 100%;
+  border-radius: 26px 26px 2px 2px;
+  object-fit: cover;
+  background-position: center;
+  filter: grayscale(15%);
+}
+
+#hand-god .frase {
+  text-align: left;
+  color: #d3d0d6;
+  font: italic 500 20px/100% 'Literata';
+  text-transform: lowercase;
+  letter-spacing: .3px;
+  position: relative;
+  z-index: 2;
+}
+
+#hand-god .frase span {
+  display: block;
+  margin-top: 7px;
+  font: 700 8.5px/100% 'Montserrat';
+  color: var(--soft);
+  text-transform: uppercase;
+  letter-spacing: 1.8px;
+  font-style: normal;
+}
+
+#hand-god .txt {
+  background: var(--box);
+  border: 1px solid var(--line);
+  padding: 34px;
+  text-align: justify;
+  font: 400 14px/155% 'Literata';
+  color: var(--text);
+ margin-top: 10px;
+}
+
+#hand-god .txt b {
+  color: #d7d4da;
+  font-weight: 600;
+}
+
+#hand-god .txt i {
+  color: var(--soft);
+}
+
+#hand-god .bottom {
+  margin-top: 10px;
+  background: var(--box2);
+  border: 1px solid var(--line);
+  border-top: 1px solid var(--accent);
+  padding: 10px 14px;
+  text-align: center;
+  font: 700 9px/100% 'Montserrat';
+  color: var(--soft);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+#hand-god:after {
+  content: "「@dune」";
+  font: bold 8.5px 'Consolas';
+  color: #969696;
+  margin-top: 5px;
+  display: block;
+  text-align: center;
+  opacity: .5;
+  text-transform: uppercase;
+}
+
+#hand-god:hover:after {
+  content: "「exclusivo para faith de puri」";
+}
